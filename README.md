@@ -45,8 +45,8 @@
 <!-- .github/workflows/recommend-articles.yml が、いいね・はてブ数と新しさからスコアを計算して自動更新（計算式は scripts/recommend-articles.mjs） -->
 <!-- RECOMMENDED:START -->
 - [文章を返さないAI「Jev」を試してみた ── 社内問い合わせのエスカレーション先は判定できるか](https://zenn.dev/yesodco/articles/yesod-jev-typesafe-inquiry-triage) <sub>(Zenn · ❤️ 25 · B! 4)</sub>
+- [GitHub Actionsのキャッシュがあふれるので、不要になった2種類を自動削除する](https://zenn.dev/yesodco/articles/yesod-github-actions-cache-cleanup) <sub>(Zenn · ❤️ 16 · B! 2)</sub>
 - [キャッシュを入れても速くならなかった ── 毎回タイムアウトする脆弱性スキャンCIを2分にするまで](https://zenn.dev/yesodco/articles/yesod-owasp-dependency-check-ci-speedup) <sub>(Zenn · ❤️ 17 · B! 3)</sub>
-- [GitHub Actionsのキャッシュがあふれるので、不要になった2種類を自動削除する](https://zenn.dev/yesodco/articles/yesod-github-actions-cache-cleanup) <sub>(Zenn · ❤️ 15 · B! 2)</sub>
 - [多段SSHの設定を.ssh/configにまとめる](https://qiita.com/ik-fib/items/12e4fab4478e360a82a1) <sub>(Qiita · ❤️ 767 · B! 509)</sub>
 - [ポート開放なしで自宅のClaude Codeへ。Paseoを2か月使った](https://zenn.dev/ik11235/articles/paseo-remote-coding-agents) <sub>(Zenn · ❤️ 3 · B! 7)</sub>
 <!-- RECOMMENDED:END -->
