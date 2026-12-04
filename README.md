@@ -33,12 +33,12 @@
 
 <!-- .github/workflows/blog-post-workflow.yml が Zenn / Qiita / Blog の RSS から自動更新（外部ホスト非依存） -->
 <!-- BLOG-POST-LIST:START -->
+- [worktreeでnpm ciすると親のnode_modulesが消える — Claude CodeとVite 8の合わせ技](https://zenn.dev/ik11235/articles/worktree-npm-ci-vite8-tsconfig) <sub>(2026-12-04)</sub>
 - [「生産性40％減・23分」は本当か？マルチタスク不向き説を一次研究とレビューで検証した](https://zenn.dev/ik11235/articles/multitasking-fact-check) <sub>(2026-11-28)</sub>
 - [令和の今、個人でFAXを送るには](https://ik-fib.com/posts/send-fax-without-fax-machine/) <sub>(2026-11-26)</sub>
 - [技術書典21に3Dプリンタ本でサークル参加しました](https://ik-fib.com/posts/techbookfest21/) <sub>(2026-11-25)</sub>
 - [転職ドラフトを使って転職先を決めたので振り返り](https://ik-fib.com/posts/job-draft-scout-2026/) <sub>(2026-11-24)</sub>
-- [GitHub rulesetのON/OFFで「マージ禁止期間」を作る](https://zenn.dev/yesodco/articles/yesod-github-ruleset-merge-freeze) <sub>(2026-11-10)</sub>
-- [whisperの文字起こしにJevで話者ラベルを付けようとしたら、Jevは要らなかった](https://zenn.dev/ik11235/articles/whisper-jev-speaker-label) <sub>(2026-10-12)</sub><!-- BLOG-POST-LIST:END -->
+- [GitHub rulesetのON/OFFで「マージ禁止期間」を作る](https://zenn.dev/yesodco/articles/yesod-github-ruleset-merge-freeze) <sub>(2026-11-10)</sub><!-- BLOG-POST-LIST:END -->
 
 ## ⭐ Recommended Articles
 
