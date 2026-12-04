@@ -48,7 +48,7 @@
 - [GitHub Actionsのキャッシュがあふれるので、不要になった2種類を自動削除する](https://zenn.dev/yesodco/articles/yesod-github-actions-cache-cleanup) <sub>(Zenn · ❤️ 16 · B! 2)</sub>
 - [キャッシュを入れても速くならなかった ── 毎回タイムアウトする脆弱性スキャンCIを2分にするまで](https://zenn.dev/yesodco/articles/yesod-owasp-dependency-check-ci-speedup) <sub>(Zenn · ❤️ 17 · B! 3)</sub>
 - [多段SSHの設定を.ssh/configにまとめる](https://qiita.com/ik-fib/items/12e4fab4478e360a82a1) <sub>(Qiita · ❤️ 767 · B! 509)</sub>
-- [ポート開放なしで自宅のClaude Codeへ。Paseoを2か月使った](https://zenn.dev/ik11235/articles/paseo-remote-coding-agents) <sub>(Zenn · ❤️ 3 · B! 7)</sub>
+- [whisperの文字起こしにJevで話者ラベルを付けようとしたら、Jevは要らなかった](https://zenn.dev/ik11235/articles/whisper-jev-speaker-label) <sub>(Zenn · ❤️ 8 · B! 1)</sub>
 <!-- RECOMMENDED:END -->
 
 ## GitHub Stats
