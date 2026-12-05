@@ -47,8 +47,8 @@
 - [文章を返さないAI「Jev」を試してみた ── 社内問い合わせのエスカレーション先は判定できるか](https://zenn.dev/yesodco/articles/yesod-jev-typesafe-inquiry-triage) <sub>(Zenn · ❤️ 25 · B! 4)</sub>
 - [GitHub Actionsのキャッシュがあふれるので、不要になった2種類を自動削除する](https://zenn.dev/yesodco/articles/yesod-github-actions-cache-cleanup) <sub>(Zenn · ❤️ 16 · B! 2)</sub>
 - [キャッシュを入れても速くならなかった ── 毎回タイムアウトする脆弱性スキャンCIを2分にするまで](https://zenn.dev/yesodco/articles/yesod-owasp-dependency-check-ci-speedup) <sub>(Zenn · ❤️ 17 · B! 3)</sub>
+- [GitHub rulesetのON/OFFで「マージ禁止期間」を作る](https://zenn.dev/yesodco/articles/yesod-github-ruleset-merge-freeze) <sub>(Zenn · ❤️ 7 · B! 2)</sub>
 - [多段SSHの設定を.ssh/configにまとめる](https://qiita.com/ik-fib/items/12e4fab4478e360a82a1) <sub>(Qiita · ❤️ 767 · B! 509)</sub>
-- [whisperの文字起こしにJevで話者ラベルを付けようとしたら、Jevは要らなかった](https://zenn.dev/ik11235/articles/whisper-jev-speaker-label) <sub>(Zenn · ❤️ 8 · B! 1)</sub>
 <!-- RECOMMENDED:END -->
 
 ## GitHub Stats
