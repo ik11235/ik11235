@@ -33,12 +33,12 @@
 
 <!-- .github/workflows/blog-post-workflow.yml が Zenn / Qiita / Blog の RSS から自動更新（外部ホスト非依存） -->
 <!-- BLOG-POST-LIST:START -->
+- [技術書典で買った大量の本を積読にしない ── Claude と Obsidian Vault で読む順番を決める](https://ik-fib.com/posts/tbf21-tsundoku-claude-vault/) <sub>(2026-12-05)</sub>
 - [worktreeでnpm ciすると親のnode_modulesが消える — Claude CodeとVite 8の合わせ技](https://zenn.dev/ik11235/articles/worktree-npm-ci-vite8-tsconfig) <sub>(2026-12-04)</sub>
 - [「生産性40％減・23分」は本当か？マルチタスク不向き説を一次研究とレビューで検証した](https://zenn.dev/ik11235/articles/multitasking-fact-check) <sub>(2026-11-28)</sub>
 - [令和の今、個人でFAXを送るには](https://ik-fib.com/posts/send-fax-without-fax-machine/) <sub>(2026-11-26)</sub>
 - [技術書典21に3Dプリンタ本でサークル参加しました](https://ik-fib.com/posts/techbookfest21/) <sub>(2026-11-25)</sub>
-- [転職ドラフトを使って転職先を決めたので振り返り](https://ik-fib.com/posts/job-draft-scout-2026/) <sub>(2026-11-24)</sub>
-- [GitHub rulesetのON/OFFで「マージ禁止期間」を作る](https://zenn.dev/yesodco/articles/yesod-github-ruleset-merge-freeze) <sub>(2026-11-10)</sub><!-- BLOG-POST-LIST:END -->
+- [転職ドラフトを使って転職先を決めたので振り返り](https://ik-fib.com/posts/job-draft-scout-2026/) <sub>(2026-11-24)</sub><!-- BLOG-POST-LIST:END -->
 
 ## ⭐ Recommended Articles
 
