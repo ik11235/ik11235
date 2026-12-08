@@ -30,9 +30,9 @@ jobs:
 
           # --- ステータス本体（旧 Stats Card 相当）---
           base: header, activity, community, repositories, metadata
-          # スコープなし Classic PAT では GraphQL の affiliations 指定が空結果を返すため、
-          # フィルタを無効化して公開リポジトリの統計・使用言語を取得する。
-          repositories_affiliations: ""
+          # デフォルトの 100 件一括クエリだと GitHub GraphQL API が 502 タイムアウトし
+          # スター数・使用言語が空になるため、バッチサイズを 50 に下げて分割取得する。
+          repositories_batch: 50
 
           # --- 使用言語の内訳 ---
           plugin_languages: yes
