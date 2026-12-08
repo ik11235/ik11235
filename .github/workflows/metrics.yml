@@ -19,11 +19,10 @@ jobs:
       - name: Generate metrics
         uses: lowlighter/metrics@latest
         with:
-          # 基本機能は GITHUB_TOKEN で動作する。
-          # private contributions や一部プラグインを使いたい場合は、
-          # PAT を作成して repo secret `METRICS_TOKEN` に登録し、下行を
-          # `token: ${{ secrets.METRICS_TOKEN }}` に差し替える。
-          token: ${{ secrets.GITHUB_TOKEN }}
+          # リポジトリ Secret `METRICS_TOKEN` に PAT を設定すると、アカウント全体の
+          # リポジトリ・使用言語・コントリビューションが正しく集計される。
+          # 未設定時は GITHUB_TOKEN にフォールバックする（このリポジトリ単体のみ集計）。
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           user: ik11235
           filename: github-metrics.svg
           template: classic

@@ -62,11 +62,21 @@
 - [SCP Secure. Co. Py SSHハンドブック](https://techbookfest.org/product/5122146458140672) <sub>(技術書典9 · [BOOTH](https://ik-fib.booth.pm/items/2369574))</sub>
 - [fishのすゝめ](https://techbookfest.org/product/5716032819822592) <sub>(技術書典応援祭 · [BOOTH](https://ik-fib.booth.pm/items/1887001))</sub>
 
-## GitHub Stats
+## 🚀 Personal Projects
+
+- [SyncTabClipper](https://github.com/ik11235/SyncTabClipper) <sub>(TypeScript · [Chrome Web Store](https://chrome.google.com/webstore/detail/synctabclipper/dlmommjngcoidankihhgklpoiknaabki))</sub> — 開いているタブをページにまとめ、アカウント間で同期できる Chrome 拡張
+- [wakatime.fish](https://github.com/ik11235/wakatime.fish) <sub>(Shell)</sub> — fish shell 向け WakaTime プラグイン
+- [download-card-maker](https://github.com/ik11235/download-card-maker) <sub>(Typst · Shell)</sub> — 技術同人誌の電子版ダウンロードカードを印刷用 PDF（A4）にするツール
+
+## 📊 GitHub Stats
 
 <!-- .github/workflows/metrics.yml が生成・コミットする SVG を参照（外部ホスト非依存） -->
 
 ![Metrics](./github-metrics.svg)
+
+## ✉️ Contact
+
+ご連絡は [X (@ik11235)](https://twitter.com/ik11235) の DM まで。
 
 <!--
 **ik11235/ik11235** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
