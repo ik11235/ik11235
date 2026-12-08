@@ -2,6 +2,7 @@
 
 - 🛠️ Web engineer.
 - 📝 Writing technical articles in Japanese on Zenn / Qiita / Blog
+- 📚 Publishing technical doujinshi at 技術書典 / BOOTH
 
 ![Last Commit](https://img.shields.io/github/last-commit/ik11235/ik11235?style=flat-square)
 
@@ -16,6 +17,8 @@
 |![](http://www.google.com/s2/favicons?domain=qiita.com)Qiita|https://qiita.com/ik-fib|
 |![](http://www.google.com/s2/favicons?domain=zenn.dev)Zenn|https://zenn.dev/ik11235|
 |![](http://www.google.com/s2/favicons?domain=slideshare.com)SlideShare|https://www.slideshare.net/ik-fib|
+|![](http://www.google.com/s2/favicons?domain=techbookfest.org)技術書典|https://techbookfest.org/organization/5781209456050176|
+|![](http://www.google.com/s2/favicons?domain=booth.pm)BOOTH|https://ik-fib.booth.pm/|
 |![](http://www.google.com/s2/favicons?domain=keybase.io)Keybase|https://keybase.io/ik11235|
 |![](http://www.google.com/s2/favicons?domain=amazon.jp)Amazon WishList|https://www.amazon.jp/hz/wishlist/ls/18Q4IYUHBAFNC|
 
@@ -50,6 +53,14 @@
 - [GitHub rulesetのON/OFFで「マージ禁止期間」を作る](https://zenn.dev/yesodco/articles/yesod-github-ruleset-merge-freeze) <sub>(Zenn · ❤️ 7 · B! 2)</sub>
 - [多段SSHの設定を.ssh/configにまとめる](https://qiita.com/ik-fib/items/12e4fab4478e360a82a1) <sub>(Qiita · ❤️ 767 · B! 509)</sub>
 <!-- RECOMMENDED:END -->
+
+## 📚 Books
+
+サークル「すいみん日和」で技術同人誌を執筆・頒布しています。
+
+- [初めての3Dプリンタ](https://techbookfest.org/product/nERVCTpiUiZ1N1iP9a14Bp) <sub>(技術書典21 · [BOOTH](https://ik-fib.booth.pm/items/9191533))</sub>
+- [SCP Secure. Co. Py SSHハンドブック](https://techbookfest.org/product/5122146458140672) <sub>(技術書典9 · [BOOTH](https://ik-fib.booth.pm/items/2369574))</sub>
+- [fishのすゝめ](https://techbookfest.org/product/5716032819822592) <sub>(技術書典応援祭 · [BOOTH](https://ik-fib.booth.pm/items/1887001))</sub>
 
 ## GitHub Stats
 
