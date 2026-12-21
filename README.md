@@ -36,12 +36,12 @@
 
 <!-- .github/workflows/blog-post-workflow.yml が Zenn / Qiita / Blog の RSS から自動更新（外部ホスト非依存） -->
 <!-- BLOG-POST-LIST:START -->
+- [Ghostty開発チームの新作ターミナルRexはいいぞ ── 複数のリモート接続経路とAIエージェント連携](https://zenn.dev/ik11235/articles/rex-terminal-remote-and-agents) <sub>(2026-12-21)</sub>
 - [Bambu Lab A1 miniをLANだけで見張る：MQTTの状態遷移を実測し、スマホに通知してMackerelでグラフにする](https://zenn.dev/ik11235/articles/bambu-a1mini-lan-mqtt-monitor) <sub>(2026-12-15)</sub>
 - [Macのカーソルが突然消える原因は、隣のMac miniだった](https://ik-fib.com/posts/mac-cursor-universal-control/) <sub>(2026-12-10)</sub>
 - [SSHのポートフォワードで自宅LANの機器に外からつなぎ、接続先を自動で切り替える](https://zenn.dev/ik11235/articles/ssh-portforward-home-lan-auto-switch) <sub>(2026-12-07)</sub>
 - [技術書典で買った大量の本を積読にしない ── Claude と Obsidian Vault で読む順番を決める](https://ik-fib.com/posts/tbf21-tsundoku-claude-vault/) <sub>(2026-12-05)</sub>
-- [worktreeでnpm ciすると親のnode_modulesが消える — Claude CodeとVite 8の合わせ技](https://zenn.dev/ik11235/articles/worktree-npm-ci-vite8-tsconfig) <sub>(2026-12-04)</sub>
-- [「生産性40％減・23分」は本当か？マルチタスク不向き説を一次研究とレビューで検証した](https://zenn.dev/ik11235/articles/multitasking-fact-check) <sub>(2026-11-28)</sub><!-- BLOG-POST-LIST:END -->
+- [worktreeでnpm ciすると親のnode_modulesが消える — Claude CodeとVite 8の合わせ技](https://zenn.dev/ik11235/articles/worktree-npm-ci-vite8-tsconfig) <sub>(2026-12-04)</sub><!-- BLOG-POST-LIST:END -->
 
 ## ⭐ Recommended Articles
 
